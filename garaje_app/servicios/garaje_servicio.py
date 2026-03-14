@@ -6,6 +6,12 @@ class GarajeServicio:
     def __init__(self):
         # Usamos una lista en memoria para almacenar los vehículos que vayan ingresando
         self.vehiculos = []
+    
+    def existe_placa(self, placa):
+        for v in self.vehiculos:
+            if v.placa.upper() == placa.upper():
+                return True
+        return False
 
     def agregar_vehiculo(self, vehiculo):
         # Método encargado de registrar el vehículo en el sistema
